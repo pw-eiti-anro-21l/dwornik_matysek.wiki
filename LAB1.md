@@ -1,7 +1,10 @@
 ### lab1 - uruchomienie
 source /opt/ros/foxy/setup.bash
+
 . install/setup.bash
+
 przechodzimy do folderu /lab1/launch
+
 ros2 launch turtlesim_launch.py
 
 ### zmiana sterowania:
