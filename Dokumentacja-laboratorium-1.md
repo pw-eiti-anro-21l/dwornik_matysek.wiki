@@ -8,10 +8,6 @@ W katalogu _launch_ znajduje się plik turtlesim_launch.py, który uruchamia dwi
 
 W katalogu _lab1_ znajduje się plik źródłowy o nazwie _publisher.py_.
 
-## **Uruchamianie pakietu**
-Aby uruchomić pakiet, należy wpisać komendę:
-
-_ros2 launch lab1 turtlesim_launch_
 ## **Działanie programu**
 
 W _publisher.py_, tworzymy klasę _Publisher_, dziedzicząca po _Node_. W konstruktorze deklarujemy publishera, który będzie wysyłał dane na topicu _/turtle1/cmd_vel_. Potem, definiujemy parametry naszego węzła sterującego. W tym przypadku, są to klawisze, które wykorzystujemy do sterowania. Jako domyślne klawisze, ustawiamy typowe dla gier komputerowych sterowanie WASD. Oprócz tego, definiujemy zegar, który będzie ciągle wykonywał funkcję _self.control_ w okresie czasu określonym przez zmienną _timer_period_ (w tym wypadku, 2 sekundy).
