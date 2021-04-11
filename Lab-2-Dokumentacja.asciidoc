@@ -1,0 +1,20 @@
+# Pliki launch
+
+_demo.launch.py_ - plik uruchamiający węzeł _robot_state_publisher_
+_rviz.launch.py_ - plik uruchamiający Rviza
+
+# Pliki wykonywalne
+
+_state_publisher.py_ - plik wykonawczy dla węzła _robot_state_publisher_
+_DH-rpy.py_ - plik służący do przekształcenia macierzy DH na RPY
+
+# Manipulator
+
+## Macierz DH
+
+
+
+
+# Schemat struktury systemu
+
+![Screenshot from 2021-04-11 23-38-02](https://user-images.githubusercontent.com/62253236/114322376-2fe92780-9b20-11eb-99df-d904f94719fe.png)
