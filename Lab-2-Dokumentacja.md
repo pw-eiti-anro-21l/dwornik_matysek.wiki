@@ -28,6 +28,7 @@ _robot.urdf.xml_ - plik z parametrami zadanymi w tablicy DH
 
 ![Screenshot from 2021-04-12 09-57-22](https://user-images.githubusercontent.com/62253236/114360670-951b3800-9b75-11eb-9410-7ea5807eadae.png)
 
+Manipulatorem można sterować za pomocą _joint_state_publisher_gui_
 
 # Publikowane tematy
 - _/tf_
