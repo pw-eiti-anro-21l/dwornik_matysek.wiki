@@ -8,6 +8,7 @@
 - oint.py - klient usługi oint
 - oint_control_srv.py - plik z interfejsem usługi oint
 - ikin.py - plik, który rozwiązuje odwróconą kinematykę, na podstawie danych otrzymanych z węzła oint
+- ocmd.py - plik, który zadaje węzłowi oint ruch po prostokącie lub elipsie
 
 # Schemat systemu
 
