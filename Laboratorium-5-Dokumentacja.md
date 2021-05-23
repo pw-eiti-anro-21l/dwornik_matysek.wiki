@@ -41,4 +41,12 @@ Oczywiście w ciągu obliczeń może potencjalnie dojść do sytuacji, w której
 Dodatkowym ograniczeniem będą ograniczenia kinematyczne manipulatora, które również zmniejszają pulę możliwych do osiągnięcia współrzędnych.
 
 # Wykresy
+Wyznaczanie eliptycznej trajektorii
+
 ![Screenshot from 2021-05-23 18-56-21](https://user-images.githubusercontent.com/62253236/119269564-9de13e00-bbf8-11eb-88a7-e83c01a3b867.png)
+Wyznaczanie prostokątnej trajektorii
+
+![Screenshot from 2021-05-23 19-39-12](https://user-images.githubusercontent.com/62253236/119270784-a0df2d00-bbfe-11eb-8fdc-247b1372399f.png)
+
+Wykres porównujący położenia wyznaczone przez węzeł nonkdl i zadane położenia:
+![Screenshot from 2021-05-23 19-24-26](https://user-images.githubusercontent.com/62253236/119270394-c1a68300-bbfc-11eb-97c7-f5dc643ae876.png)
