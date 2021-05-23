@@ -7,11 +7,11 @@
 ## Pliki skryptowe
 - oint.py - klient usługi oint
 - oint_control_srv.py - plik z interfejsem usługi oint
-- ikin.py - plik, który rozwiązuje odwróconą kinematykę, na podstawie danych otrzymanych z węzła oint
+- ikin.py - plik, który rozwiązuje odwróconą kinematykę, na podstawie otrzymanej zadanej pozycji
 - ocmd.py - plik, który zadaje węzłowi oint ruch po prostokącie lub elipsie
 
 # Schemat systemu
-
+![Screenshot from 2021-05-23 18-54-10](https://user-images.githubusercontent.com/62253236/119269509-52c72b00-bbf8-11eb-81bb-89106052f194.png)
 # Tematy
 ## Publishery
 ### Oint
@@ -41,3 +41,4 @@ Oczywiście w ciągu obliczeń może potencjalnie dojść do sytuacji, w której
 Dodatkowym ograniczeniem będą ograniczenia kinematyczne manipulatora, które również zmniejszają pulę możliwych do osiągnięcia współrzędnych.
 
 # Wykresy
+![Screenshot from 2021-05-23 18-56-21](https://user-images.githubusercontent.com/62253236/119269564-9de13e00-bbf8-11eb-88a7-e83c01a3b867.png)
